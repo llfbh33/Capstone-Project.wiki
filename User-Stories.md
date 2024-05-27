@@ -65,7 +65,7 @@
 * As a logged in user, I want to be able to delete any notebook I have created.
   * When I'm on the `/profile` or `/profile/notebook/:notebookId` pages:
    * I can permanently delete any notebook which I have created.
-     * I will receive a confirmation modal asking if I am sure I want to delete the specified notebook.
+     * I will receive a confirmation modal to make sure I am not deleting the notebook by mistake.
        * So if I decide I no longer enjoy the subject of the specific notebook I can leave it behind and start fresh.
 
 
@@ -73,32 +73,38 @@
 
 ### Create an Entry
 
-* As a logged in user I want to be able to add entries to any of my notebooks
-  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` page:
-    * I can add a new comment to a selected (dropdown appears) expense.
-      * So I can give my thoughts to others involved with the selected expense.
+* As a logged in user I want to be able to add entries to a specific notebook on `/profile/notebook/:notebookId`
+  * When I'm on the `/profile/notebook/:notebookId` page:
+    * I can add a new entry to the notebook I am currently viewing.
+      * So I can separate out my ideas for the specified notebook into separate files.
 
-### Viewing Comments
+### Viewing Entries
 
-* As a logged in user, I want to be able to view all the comments associated with a selected expense.
-  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` page:
-    * I can view up to 5 comments at a time on the selected details dropdown
-      * So that I can know the thoughts and ideas of everyone involved with the expense.
+* As a logged in user, I want to be able to view all the entries I have which are associated with a specific notebook.
+  * When I'm on the `/profile/notebook/:notebookId` page:
+    * I can view all my entries and rearrange them in which ever order I would like.
+    * I can click on the entry I would like to see and it lets me view the entire contents of my entry.
+      * So that I can keep my writing and thoughts more organized to help in my writing endeavors.
 
-### Updating Comments
+### Updating Entries
 
-* As a logged in user, I want to be able to edit my comments by clicking on a pencil icon button associated with comment under the delete button.
-  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` pages:
-    * I can click the pencil icon button to make permanent changes to any comment I posted.
-      * So that I can fix any errors in my comments.
+* As a logged in user, I want to be able to edit the contents of my entrie.
+  * When I'm on the `/profile/notebook/:notebookId` page:
+    * I can edit the order of my entries as well as the names of my entries.
+      * So that I can rearrange my thoughts and update when needed.
+  * When I'm on the `/profile/notebook/:notebookId/entry/:entryId` page:
+    * I can edit the contents of my entries
+      * So that I can write what ever I would like to and work on improving my skills over time
 
-### Deleting Comments
+### Deleting Entries
 
-* As a logged in user, I want to be able to delete any comment I created by clicking a X button associated with the comment.
-  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` pages:
-   * I can click an X button associated with the comment to permanently delete that comment.
-     * I will receive a confirmation modal asking if I am sure I want to delete the comment.
-       * So if I shouldn't have publicly said something, I can easily remove it.
+* As a logged in user, I want to be able to delete any entry I created.
+  * When I'm on the `/profile/notebook/:notebookId` page:
+    * I can delete any entry I would like to by clicking on it.
+  * When I'm on the `/profile/notebook/:notebookId/entry/:entryId` page:
+    * I can delete the entry I currently have open and it will then divert me to the specified notebooks page.
+      * I will receive a confirmation modal to make sure I am not deleting an entry by mistake.
+        * So if I decide that I do not like any of my writing in that entry I can start over fresh.
 
 
 ## Payments
