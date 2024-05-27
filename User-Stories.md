@@ -132,34 +132,42 @@
 
 * As a logged in user, I want to be able to change what entries within a notebook are available for the public to view and for any updates to my public notebooks or entries to be reflected in my post. 
   * When I am on the `/profile` or `/public/:publicId` pages:
-    * I can update the information which is output within my posts via the left side information nav bar
+    * I can update the information which is output within my posts via the left side information nav bar.
+      * So that I am able change what writing I share with the community depending on how confident I am feeling.
 
-## Friends
+### Deleting Posts
 
-### Add a Friend
+* As a logged in user, I want to be able to delete any post I created.
+  * When I'm on the `/profile` or `/public/:publicId` pages:
+    * I can remove any post of an entry or notebook from the public view.
+      * I will receive a confirmation modal to make sure I am not removing an entry or notebook by mistake.
+        * So if I decide that I am not quite ready to share what I have created I can take a step back until I am ready.
 
-* As a logged in user, I want to be able to add friends to my account.
-  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` (opens a modal) page:
-    * I can click the Invite Friends button, or add button on the Friends headliner.
-      * I can add a friend to my friends list by entering their email.
-       * So that All my friends and I can split expenses fairly.
 
-### View Friends
+## Comments
 
-* As a logged in user, I want to be able to view all of my friends names in a list.
-  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` page:
-    * I can view all my friends names with a scroll bar.
+### Add a comment
+
+* As a logged in user, I want to be able to comment on any post of a notebook or entry which is public.
+  * When I'm on the `/public/:publicId` page:
+    * I can click into a post and leave a comment about the users writing.
+      * So that I can help build up others in the community, providing tips and critique on their efforts.
+
+### View a comment
+
+* As a logged in user, I want to be able to see all comments for a specific post when I am viewing that post.
+  * When I'm on the `/public/:publicId` page:
+    * I can view all posts for a specific entry or notebook
       * So that I can see a list of all my friends.
+* As a logged in user, I want to see all comments on my personal entries and notebooks within my profile.
+  * When I'm on the `/profile` page:
+    * I can view all comments for a specific entry or notebook via the left side information nav bar.
+      * So that I can see any ideas or constructive criticism provided to me while I continue improving my writing
 
-* As a logged in user, I want to be able to view the details of expenses between each of my friends individually.
-  * When I'm on the `/:userId/friends/:friendId` page:
-    * I can view all expenses between me and my selected friend.
-      * So I can see if either of us owe each other any money.
+### Delete a comment
 
-### Delete Friends
-
-* As a logged in user, I want to be able to delete any any friend by clicking a X button next to their name.
-  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` (opens a model) pages:
-   * I can click an X button associated with my friend to permanently delete that friend.
-     * I will receive a confirmation modal asking if I am sure I want to delete my friend.
-       * So if my friend never paid me, I no longer have to talk to them.
+* As a logged in user, I want to be able to delete any comment I have made or others have made on my posts.
+  * When I'm on the `/public/:publicId` or `/profile` pages:
+   * I can click a delete button provided with the specific comment
+     * I will receive a confirmation modal asking if I am sure I am not deleting the comment by mistake.
+       * So if i am not feeling comfortable with what I have said to someone publicly about their work or I do not appreciate what someone has said to me, I can remove it from site and mind.
