@@ -49,6 +49,7 @@
 * Logged in users can merge one or more of their own entries within the same notebook
 * Search bar for posted notebooks and entries, can search by notebook name, entry name, or user name
 * Include a spellcheck API
+* Add pagination to the post stream
 
 ## 7. Bonus Notes
 
