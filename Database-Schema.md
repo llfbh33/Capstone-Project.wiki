@@ -1,48 +1,50 @@
--- adjust to this project
-
 # Database Schema
 
 ![image](https://github.com/OrangeTabia/Python-Project/assets/131227932/0856d921-fc2b-474a-b1ce-41e04f2ed815)
 
 ## `Users`
 
-| column name   | data type | details                          |
-|---------------|-----------|----------------------------------|
-| id            | integer   | not null, primary key            |
-| name          | string    | string(100), not null            |
-| email         | string    | string(50), not null, unique     |
-| password      | string    | string(255), not null             |
-| profile_image | string    | string(1000), not null           |
-| created_at    | datetime  | not null                         |
-| updated_at    | datetime  | not null                         |
+| column name   | data type     | details                          |
+|---------------|---------------|----------------------------------|
+| id            | integer       | not null, primary key            |
+| name          | string(100)   | not null                         |
+| email         | string(50)    | not null, unique                 |
+| password      | string(50)    | not null                         |
+| profile_image | string        | not null                         |
+| created_at    | datetime      | not null, default(CURRENT_DATE)  |
+| updated_at    | datetime      | not null, default(CURRENT_DATE)  |
 
 
-## `Friends`
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| user_id     | integer   | not null, foreign key |
-| friend_id   | integer   | not null, foreign key |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+## `Notebooks`
 
-* many-to-many join table between Users
+| column name | data type     | details                          |
+|-------------|---------------|----------------------------------|
+| id          | integer       | not null, primary key            |
+| user_id     | integer       | not null, foreign key            |
+| name        | string(100)   | not null,                        |
+| theme       | string(50)    | not null, default('default')     |
+| banner      | string(255)   | not null, default('')            |
+'https://www.canva.com/design/DAGGZWfPTBE/PGDDr-Spsgq2NEZ-yvrBbQ/view?utm_content=DAGGZWfPTBE&utm_campaign=designshare&utm_medium=link&utm_source=editor'
+| is_public   | boolean       | not null, default(false)         |
+| created_at  | datetime      | not null, default(CURRENT_DATE)  |
+| updated_at  | datetime      | not null, default(CURRENT_DATE)  |
 
 
-## `Friends Expenses`
+## `Entries`
 
-| column name | data type | details                  |
-|-------------|-----------|--------------------------|
-| id          | integer   | not null, primary key    |
-| payer_id    | integer   | not null, foreign key    |
-| receiver_id | integer   | not null, foreign key    |
-| description | string    | string(1000), not null   |
-| amount      | integer   | not null                 |
-| expense_date| date      | not null                 |
-| settled     | boolean   | not null, default = False|
-| notes       | string    | string(200)              |
-| created_at  | datetime  | not null                 |
-| updated_at  | datetime  | not null                 |
+| column name | data type   | details                  |
+|-------------|-------------|--------------------------|
+| id          | integer     | not null, primary key    |
+| user_id     | integer     | not null, foreign key    |
+| notebook_id | integer     | not null, foreign key    |
+| name        | string(100) | not null                 |
+| amount      | integer     | not null                 |
+| expense_date| date        | not null                 |
+| settled     | boolean     | not null, default = False|
+| notes       | string      | string(200)              |
+| is_public   | boolean       | not null, default(false)         |
+| created_at  | datetime    | not null                 |
+| updated_at  | datetime    | not null                 |
 
 * payer_id owes the money 
 
