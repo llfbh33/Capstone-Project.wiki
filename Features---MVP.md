@@ -38,13 +38,15 @@
 * Logged in users can delete any comment they have posted, or is posted on one of their notebooks or entries
 * Any logged in user can see any comment posted to any notebook or entry
 
-## 5. Bonus Features
-
-* Logged in users can merge one or more of their own entries within the same notebook
-* Search bar for posted notebooks and entries, can search by notebook name, entry name, or user name
-
-## 6. Bonus Followers
+## 5. Bonus Followers
 
 * Users can follow other users
 * Users can remove users they are following
 * Users can see all users they are following and that are following them
+
+## 6. Bonus Features
+
+* Logged in users can merge one or more of their own entries within the same notebook
+* Search bar for posted notebooks and entries, can search by notebook name, entry name, or user name
+* Count on characters left for comments
+
