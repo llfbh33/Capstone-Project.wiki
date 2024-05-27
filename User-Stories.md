@@ -53,37 +53,27 @@
     * I can view all the notebooks I have previously created.
       * So I can see if any new entries need a new notebook or will fit within a previously created category
 
-* As a logged in user, I want to be able to view all of my pending expenses.
-  * When I'm on the `/:userId/dashboard` or `/:userId/friends/:friendId` page:
-    * I can view the ten most recent unsettled expenses whether I owe someone or they owe me.
-      * So that I can view all my current unsettled expenses.
+### Updating a Notebook
 
-* As a logged in user, I want to be able to view a specific expense and its associated friends, group, comments, notes, and amounts due.
-  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` page:
-    * I can view the details of the expense, as well as the associated friends, group, comments, notes, and amounts due.
-      * So that I can see what I owe, what is owed to me, and have the ability to add comments to and edit the specified expenses (when expense is expanded).
+* As a logged in user, I want to be able to edit my notebooks by clicking an Edit button associated with the notebook.
+  * When I'm on the `/profile` or `/profile/notebook/:notebookId` pages:
+    * I can edit the name and theme of a notebook
+      * So that I can fix any errors or change the name or theme as my understanding of each work evolves.
 
-### Updating Expense
+### Deleting Notebook
 
-* As a logged in user, I want to be able to edit my expenses by clicking an Edit button associated with the expense anywhere that expense appears.
-  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` (click for modal) pages:
-    * I can click "Edit expense" to make permanent changes to any expense I am associated with.
-      * So that I can fix any errors in expenses I am associated with.
-
-### Deleting Expense
-
-* As a logged in user, I want to be able to delete any expense I'm associated with by clicking a X button associated with the expense anywhere that expense appears.
-  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` pages:
-   * I can click an X button associated with the expense to permanently delete that expense.
-     * I will receive a confirmation modal asking if I am sure I want to delete the expense.
-       * So if the expense was a mistake I don't have to pay it.
+* As a logged in user, I want to be able to delete any notebook I have created.
+  * When I'm on the `/profile` or `/profile/notebook/:notebookId` pages:
+   * I can permanently delete any notebook which I have created.
+     * I will receive a confirmation modal asking if I am sure I want to delete the specified notebook.
+       * So if I decide I no longer enjoy the subject of the specific notebook I can leave it behind and start fresh.
 
 
-## Comments
+## Entries
 
-### Create a Comment
+### Create an Entry
 
-* As a logged in user associated to an expense, I want to be able to add comments to that expense.
+* As a logged in user I want to be able to add entries to any of my notebooks
   * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` page:
     * I can add a new comment to a selected (dropdown appears) expense.
       * So I can give my thoughts to others involved with the selected expense.
