@@ -4,3 +4,4 @@ Welcome to the Capstone-Project wiki!
 
 * [[Feature List|https://github.com/llfbh33/Capstone-Project/wiki/Features---MVP]]
 * [[User Stories|https://github.com/llfbh33/Capstone-Project/wiki/User-Stories]]
+* [[User Stories|https://github.com/llfbh33/Capstone-Project/wiki/Database-Schema]]
