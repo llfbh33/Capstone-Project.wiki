@@ -10,10 +10,10 @@
 * Logged in users are directed to their profile page which displays their notebooks.
 * Logged out users can ONLY access the landing page.
 
-## 1. NoteBooks
+## 1. Notebooks
 
 * Logged in users can create and name notebooks which hold writing pieces centered on the same topic.
-* Logged in users can edit their notebook names and themes.
+* Logged in users can edit their notebook names and themes(at least 2 theme options).
 * Logged in users can delete their notebooks.
 * When logged in, individual users can view all their own notebooks or any public notebooks from other users.
 
@@ -29,20 +29,22 @@
 * Logged in users can post their entries or notebooks publicly.
 * Logged in users can edit which portions of their notebooks are seen publicly.
 * Logged in users can remove a notebook or entry from being public
-* Logged in users can see their publicly posted notebooks and entries
+* Any Logged in user can see any publicly posted notebooks and entries
 
 ## 4. Comments
 
-* Logged in users can comment on any public.
-* Logged in users can delete friends from their friend list.
-* All users can view a list of friends.
+* Logged in users can comment on any public notebook or entry.
+* Logged in users can edit any comment they have posted on a notebook or entry
+* Logged in users can delete any comment they have posted, or is posted on one of their notebooks or entries
+* Any logged in user can see any comment posted to any notebook or entry
 
 ## 5. Bonus Features
 
-Bonus: Groups
+* Logged in users can merge one or more of their own entries within the same notebook
+* Search bar for posted notebooks and entries, can search by notebook name, entry name, or user name
 
-* Users should be able to view all groups they are a part of.
-* Users should be able to create reoccurring expenses for groups.
-* Users should be able to update reoccurring expenses for groups.
-* Users should be able to delete reoccurring expenses for groups.
-* Users should be able to add and remove friends from groups.
+## 6. Bonus Followers
+
+* Users can follow other users
+* Users can remove users they are following
+* Users can see all users they are following and that are following them
