@@ -1,5 +1,3 @@
--- adjust  to this project
-
 ## Users
 
 ### Sign Up
@@ -39,21 +37,21 @@
       * So that I can easily log out to keep my information secure.
 
 
-## Expenses
+## Notebooks
 
-### Create Expense
+### Create Notebook
 
-* As a logged in user, I want to be able to create a new expense.
-  * When I'm on the `/:userId` (with modal) page:
-    * I can add a new expense between a friend or a group.
-      * So that I can split expenses between my friend or group.
+* As a logged in user, I want to be able to create a Notebook.
+  * When I'm on the `/profile` page:
+    * I can add a new notebook to my list of notebooks.
+      * So I can have a location to store all writing centered around a specific topic
 
-### Viewing Expenses
+### Viewing Notebooks
 
-* As a logged in user, I want to be able to view all of my pending and settled expenses.
-  * When I'm on the `/:userId/all` page:
-    * I can view the ten most recently pending or settled expenses.
-      * So that I can view my current and past expense history.
+* As a logged in user, I want to be able to view all of the notebooks I have created.
+  * When I'm on the `/profile` page:
+    * I can view all the notebooks I have previously created.
+      * So I can see if any new entries need a new notebook or will fit within a previously created category
 
 * As a logged in user, I want to be able to view all of my pending expenses.
   * When I'm on the `/:userId/dashboard` or `/:userId/friends/:friendId` page:
