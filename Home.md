@@ -2,4 +2,4 @@ Welcome to the Capstone-Project wiki!
 
 ## Pages:
 
-* [[Feature List|]]
+* [[Feature List|https://github.com/llfbh33/Capstone-Project.wiki.git]]
