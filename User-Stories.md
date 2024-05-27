@@ -107,22 +107,32 @@
         * So if I decide that I do not like any of my writing in that entry I can start over fresh.
 
 
-## Payments
+## Posting Notebooks or Entries
 
-### Create a payment
+### Create a post
 
-* As a logged in user, I want to be able settle my expenses.
-  * When I'm on the `/:userId/all`, `/:userId/dashboard`, or `/:userId/friends/:friendId` (opens a modal) page:
-    * I can pay expenses between a friend or a group, now or set for a future date.
-      * So that I can pay off the friends I owe money to.
+* As a logged in user, I want to be able to post any notebook or sections of a notebook I feel ready to share with the community for critique.
+  * When I'm on the `/profile` or `/profile/notebook/:notebookId` page:
+    * I can click on a button associate with a notebook to set it to public which will add it to the public stream.
+      * So that I can receive acclaim, criticisms, and/or critiques for my work from the community.
+* As a logged in user, I want to be able to post any entries I feel ready to share with the community for critique.
+  * When I'm on the `/profile/notebook/:notebookId` or `/profile/notebook/:notebookId/entry/entryId` page:
+    * I can click on a button associate with a notebook to set it to public which will add it to the public stream.
+      * So that I can receive acclaim, criticisms, and/or critiques for my work from the community.
 
-### Viewing Payments
+### Viewing Posts
 
-* As a logged in user, I want to be able to view all of my past payments.
-  * When I'm on the `/:userId/friends/:friendId` page:
-    * I can view the ten most recently settled payments.
-      * So that I can view all my past payments and payments sent to me.
+* As a logged in user, I want to be able to view all posts made to the public stream
+  * When I'm on the `/public` page:
+    * I can view cards of the most recent posts with a small sample of the entry or notebook.
+    * I can click on the card to see the contents of the notebook or an entire entry.
+       * So that I can read and enjoy both my and others writing to gain inspiration and experience a good piece of artwork.
 
+### Updating Posts
+
+* As a logged in user, I want to be able to change what entries within a notebook are available for the public to view and for any updates to my public notebooks or entries to be reflected in my post. 
+  * When I am on the `/profile` or `/public/:publicId` pages:
+    * I can update the information which is output within my posts via the left side information nav bar
 
 ## Friends
 
