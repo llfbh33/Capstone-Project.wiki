@@ -1,3 +1,5 @@
+-- adjust to this project
+
 # Database Schema
 
 ![image](https://github.com/OrangeTabia/Python-Project/assets/131227932/0856d921-fc2b-474a-b1ce-41e04f2ed815)
