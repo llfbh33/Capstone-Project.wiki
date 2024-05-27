@@ -50,3 +50,9 @@
 * Search bar for posted notebooks and entries, can search by notebook name, entry name, or user name
 * Count on characters left for comments
 
+## 7. Bonus Notes
+
+* User can make notes on their entries
+* Notes can be edited
+* Notes can be deleted
+* Notes can be seen
