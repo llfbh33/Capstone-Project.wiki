@@ -24,7 +24,7 @@
 * Logged in users can delete their own entries.
 * Logged in users can see all of their own entries as well as any publicly posted entries.
 
-## 3. Posting Notebooks or Entries
+## 3. Posts (Posting Notebooks or Entries)
 
 * Logged in users can post their entries or notebooks publicly.
 * Logged in users can edit which portions of their notebooks are seen publicly.
