@@ -53,7 +53,7 @@
 
 ## 7. Bonus Notes
 
-* User can make notes on their entries
-* Notes can be edited
-* Notes can be deleted
-* Notes can be seen
+* Logged in users can make notes on their entries
+* Logged in users can edit the notes they have made on their entries
+* Logged in users can delete notes they have made on their entries
+* Logged in users can see the location a note was inserted within an entry, then click on that location to see the note (in an effort to keep the writing space clean)
