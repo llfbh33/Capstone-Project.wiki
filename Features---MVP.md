@@ -48,7 +48,7 @@
 
 * Logged in users can merge one or more of their own entries within the same notebook
 * Search bar for posted notebooks and entries, can search by notebook name, entry name, or user name
-* Count on characters left for comments
+* Include a spellcheck API
 
 ## 7. Bonus Notes
 
