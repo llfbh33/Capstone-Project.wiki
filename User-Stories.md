@@ -107,7 +107,7 @@
         * So if I decide that I do not like any of my writing in that entry I can start over fresh.
 
 
-## Posting Notebooks or Entries
+## Posts (Posting Notebooks or Entries)
 
 ### Create a post
 
