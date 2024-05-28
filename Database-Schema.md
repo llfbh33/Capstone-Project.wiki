@@ -12,7 +12,7 @@
 | email         | string(50)    | not null, unique                 |
 | password      | string(50)    | not null                         |
 | profile_image | string        | not null                         |
-| theme         | string(50)    | not null, default('default')      |
+| theme         | string(50)    | not null, default('default')     |
 | created_at    | date          | not null, default(CURRENT_DATE)  |
 | updated_at    | date          | not null, default(CURRENT_DATE)  |
 
@@ -24,96 +24,79 @@
 | id          | integer       | not null, primary key             |
 | user_id     | integer       | not null, foreign key             |
 | name        | string(100)   | not null,                         |
-| created_at  | datetime      | not null, default(CURRENT_DATE)   |
-| updated_at  | datetime      | not null, default(CURRENT_DATE)   |
+| created_at  | date          | not null, default(CURRENT_DATE)   |
+| updated_at  | date          | not null, default(CURRENT_DATE)   |
+
+* A notebook should be deleted if a user deletes their account.
 
 
 ## `Entries`
 
-| column name | data type   | details                  |
-|-------------|-------------|--------------------------|
-| id          | integer     | not null, primary key    |
-| user_id     | integer     | not null, foreign key    |
-| notebook_id | integer     | not null, foreign key    |
-| name        | string(100) | not null                 |
-| content     | blob        |                          |
-| created_at  | datetime    | not null                 |
-| updated_at  | datetime    | not null                 |
+| column name | data type   | details                           |
+|-------------|-------------|-----------------------------------|
+| id          | integer     | not null, primary key             |
+| user_id     | integer     | not null, foreign key             |
+| notebook_id | integer     | not null, foreign key             |
+| name        | string(100) | not null                          |
+| content     | blob        | not null                          |
+| created_at  | date        | not null, default(CURRENT_DATE)   |
+| updated_at  | date        | not null, default(CURRENT_DATE)   |
+
+* An entry should be deleted if a notebook is deleted.
 
 
 ## `Posts`
 
-| column name       | data type   | details               |
-|-------------------|-------------|-----------------------|
-| id                | integer     | not null, primary key |
-| entry_Id          | integer     | not null, foreign key |
-| message           | string(250) |                       |
-| created_at        | date        | not null              |
-| updated_at        | date        | not null              |
+| column name       | data type   | details                         |
+|-------------------|-------------|---------------------------------|
+| id                | integer     | not null, primary key           |
+| entry_Id          | integer     | not null, foreign key           |
+| message           | string(250) |                                 |
+| created_at        | date        | not null, default(CURRENT_DATE) |
+| updated_at        | date        | not null, default(CURRENT_DATE) |
+
+* A post should be deleted if an entry is deleted or turned to private.
 
 
 ## `Comments`
 
-| column name       | data type | details               |
-|-------------------|-----------|-----------------------|
-| id                | integer   | not null, primary key |
-| user_id           | integer   | not null, foreign key |
-| friends_expense_id| integer   | foreign key           |
-| group_expense_id  | integer   | foreign key           |
-| comment           | string    | not null, string(200) |
-| created_at        | datetime  | not null              |
-| updated_at        | datetime  | not null              |
+| column name       | data type   | details                         |
+|-------------------|-------------|---------------------------------|
+| id                | integer     | not null, primary key           |
+| user_id           | integer     | not null, foreign key           |
+| enrty_id          | integer     | not null, foreign key           |
+| comment           | string(600) | not null,                       |
+| created_at        | date        | not null, default(CURRENT_DATE) |
+| updated_at        | date        | not null, default(CURRENT_DATE) |
 
+* A comment should NOT be deleted if an entry is turned to private - a user should be able to see all comments on the 
+     entry/:entryId page so they can use the provided information while improving their writing.
+* A comment should be deleted if an entry is deleted.
 
 ## BONUS
 
-![image](https://github.com/OrangeTabia/Python-Project/assets/131227932/9eb8aded-b63c-4bd6-87a8-6dd8427687b1)
+![image]()
 
 
-## `Groups`
+## `Followers` - join table
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| creator_id  | integer   | not null, foreign key |
-| name        | string    | string(100), not null |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| column name   | data type | details                         |
+|---------------|-----------|---------------------------------|
+| follower_id   | integer   | not null, foreign key           |
+| following_id  | integer   | not null, foreign key           |
+| created_at    | date      | not null, default(CURRENT_DATE) |
+| updated_at    | date      | not null, default(CURRENT_DATE) |
 
+* A followers connection should be deleted if a user deletes their account
 
-## `Group Memberships`
+## `Tags`
 
-| column name | data type | details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null, primary key |
-| user_id     | integer   | not null, foreign key |
-| group_id    | integer   | not null, foreign key |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| column name   | data type | details                         |
+|---------------|-----------|---------------------------------|
+| id            | integer   | not null, primary key           |
+| entry_id      | integer   | not null, foreign key           |
+| note          | integer   | not null, foreign key           |
+| created_at    | date      | not null, default(CURRENT_DATE) |
+| updated_at    | date      | not null, default(CURRENT_DATE) |
 
-
-## `Group Expenses`
-
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| group_id    | integer   | not null, foreign key     |
-| description | string    | string(200), not null     |
-| amount      | integer   | not null                  |
-| settled     | boolean   | not null, default = False |
-| expense_date| date      | not null                  |
-| notes       | string    | string(200)               |
-| created_at  | datetime  | not null                  |
-| updated_at  | datetime  | not null                  |
-
-
-## `Group Expense Memberships`
-| column name      | data type | details                 |
-|------------------|-----------|-------------------------|
-| id               | integer   | not null, primary key   |
-| user_id          | integer   | not null, foreign key   |
-| group_expense_id | integer   | not null, foreign key   |
-| is_receiving     | boolean   | not null, default = True|
-| amount           | integer   | not null                |
-| created_at       | datetime  | not null                |
-| updated_at       | datetime  | not null                |
+* A tag should be deleted if an entry is deleted
