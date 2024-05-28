@@ -69,7 +69,7 @@
 | created_at        | date        | not null, default(CURRENT_DATE) |
 | updated_at        | date        | not null, default(CURRENT_DATE) |
 
-* A comment should NOT be deleted if an entry is turned to private - a user should be able to see all comments on the 
+* A comment should NOT be deleted if an entry is turned to private - a user should be able to see all comments on the.
      entry/:entryId page so they can use the provided information while improving their writing.
 * A comment should be deleted if an entry is deleted.
 
@@ -87,7 +87,19 @@
 | created_at    | date      | not null, default(CURRENT_DATE) |
 | updated_at    | date      | not null, default(CURRENT_DATE) |
 
-* A followers connection should be deleted if a user deletes their account
+* A followers connection should be deleted if a user deletes their account.
+
+## `Likes`
+
+| column name   | data type     | details                         |
+|---------------|---------------|---------------------------------|
+| id            | integer       | not null, primary key           |
+| post_id       | integer       | not null, foreign key           |
+| is_liked      | boolean       | not null                        |
+| created_at    | date          | not null, default(CURRENT_DATE) |
+| updated_at    | date          | not null, default(CURRENT_DATE) |
+
+* All likes associated with a post will be deleted if the post is removed.
 
 ## `Tags`
 
@@ -99,4 +111,4 @@
 | created_at    | date          | not null, default(CURRENT_DATE) |
 | updated_at    | date          | not null, default(CURRENT_DATE) |
 
-* A tag should be deleted if an entry is deleted
+* A tag should be deleted if an entry is deleted.
