@@ -102,18 +102,18 @@
 
 ### Updating Entries
 
-* As a logged in user, I want to be able to edit the contents of any of my entry.
-  * When I'm on the `/profile/notebook/:notebookId/entry/:entryId` page:
+* As a logged in authorized user, I want to be able to edit the contents of any of my entry.
+  * When I'm on the `/home/notebook/:notebookId/entry/:entryId` page:
     * I can edit the contents of my entries.
       * So that I can write what ever I would like to and work on improving my skills over time.
 
 ### Deleting Entries
 
-* As a logged in user, I want to be able to delete any entry I created.
-  * When I'm on the `/profile/notebook/:notebookId` page:
+* As a logged in authorized user, I want to be able to delete any entry I created.
+  * When I'm on the `/home/notebook/:notebookId` page:
     * I can delete any entry I would like to by clicking on a delete icon.
        * I will receive a confirmation modal to make sure I am not deleting an entry by mistake.
-  * When I'm on the `/profile/notebook/:notebookId/entry/:entryId` page:
+  * When I'm on the `/home/notebook/:notebookId/entry/:entryId` page:
     * I can delete the entry I currently have open and it will then divert me to the notebooks page from which the entry used to belong.
       * I will receive a confirmation modal to make sure I am not deleting an entry by mistake.
         * So if I decide that I do not like any of my writing in that entry I can start over fresh.
@@ -123,40 +123,44 @@
 
 ### Create a post
 
-* As a logged in user, I want to be able to post any entry I feel ready to share with the community for constructive criticism.
+* As a logged in authorized user, I want to be able to post any entry I feel ready to share with the community for constructive criticism.
   * When I'm on the `/home/notebook/:notebookId` or `/home/notebook/:notebookId/entry/entryId` page:
     * I can click on a button associate with an entry to set it to public which will add it to the public stream.
+    * I can create a small blurb about my entry to let the community know my directive and inspiration for my writing piece
       * So that I can receive acclaim, criticisms, and/or critiques for my work from the community.
 
 ### Viewing Posts
 
-* As a logged in user, I want to be able to view all posts made to the public feed.
+* As a logged in authorized user, I want to be able to view all posts made to the public feed.
   * When I'm on the `/public` page:
-    * I can view cards of the most recent posts with a small sample of the entry or notebook.
-    * I can click on the card to see the contents of the notebook or an entire entry.
+    * I can view cards of the most recent posts with a small sample of the entry they posted.
+    * I can click on the card to see the contents of the entire entry.
        * So that I can read and enjoy both my and others writing to gain inspiration and experience a good piece of artwork.
 
 ### Updating Posts
 
-* As a logged in user, I want to be able to change what entries within a notebook are available for the public to view and for any updates to my public notebooks or entries to be reflected in my post. 
-  * When I am on the `/profile` or `/public/:publicId` pages:
-    * I can update the information which is output within my posts via the left side information nav bar.
+* As a logged in authorized user, I want to be able to update the message included in my post and have updates to my public entries reflected in my 
+           posts.
+  * When I am on the `/home` or `/public/:publicId` pages:
+    * I can update message included with my post.
+      * So that if I find a better way to explain the inspiration for my writing I can change what I previously wrote.
+    * I can continue to add to my entries and they will be reflected in the public post.
       * So that I am able change what writing I share with the community depending on how confident I am feeling.
 
 ### Deleting Posts
 
-* As a logged in user, I want to be able to delete any post I created.
-  * When I'm on the `/profile` or `/public/:publicId` pages:
-    * I can remove any post of an entry or notebook from the public view.
-      * I will receive a confirmation modal to make sure I am not removing an entry or notebook by mistake.
-        * So if I decide that I am not quite ready to share what I have created I can take a step back until I am ready.
+* As a logged in authorized user, I want to be able to delete any post I have created.
+  * When I'm on the `/home` or `/public/:publicId` pages:
+    * I can remove any post of an entry which I have created from the public view.
+      * I will receive a confirmation modal to make sure I am not removing an entry from the public view by mistake.
+        * So if I decide that I am not quite ready to share what I have created I can take a step back for the time being.
 
 
 ## Comments
 
 ### Add a comment
 
-* As a logged in user, I want to be able to comment on any post of a notebook or entry which is public.
+* As a logged in user, I want to be able to comment on any public post of an entry.
   * When I'm on the `/public/:publicId` page:
     * I can click into a post and leave a comment about the users writing.
       * So that I can help build up others in the community, providing tips and critique on their efforts.
@@ -165,17 +169,22 @@
 
 * As a logged in user, I want to be able to see all comments for a specific post when I am viewing that post.
   * When I'm on the `/public/:publicId` page:
-    * I can view all posts for a specific entry or notebook
-      * So that I can see a list of all my friends.
-* As a logged in user, I want to see all comments on my personal entries and notebooks within my profile.
-  * When I'm on the `/profile` page:
-    * I can view all comments for a specific entry or notebook via the left side information nav bar.
+    * I can view all posts for the specific entry.
+      * So that I can see what other users thought about a specific piece.
+* As a logged in user, I want to see all comments on my personal entries within my profile.
+  * When I'm on the `/home`  page:
+    * I can view all comments under the comments tab via the left side navigation bar.
+      * So that I can see any ideas or constructive criticism provided to me while I continue improving my writing
+* As a logged in user, I want to see all comments on my personal entries with the specified entry.
+  * When I'm on the `/home/notebook/:notebookId/entry/:entryId`  page:
+    * I can view all comments for the specific entry below where I edit my entry.
       * So that I can see any ideas or constructive criticism provided to me while I continue improving my writing
 
 ### Delete a comment
 
-* As a logged in user, I want to be able to delete any comment I have made or others have made on my posts.
-  * When I'm on the `/public/:publicId` or `/profile` pages:
-   * I can click a delete button provided with the specific comment
+* As a logged in user, I want to be able to delete any comment I have made on any post or others have made on my posts.
+  * When I'm on the `/public/:publicId`, `/home`, or `/home/notebook/:notebookId/entry/:entryId` pages:
+   * I can click a delete button provided with any comment I have created or others have made on my posts.
      * I will receive a confirmation modal asking if I am sure I am not deleting the comment by mistake.
-       * So if i am not feeling comfortable with what I have said to someone publicly about their work or I do not appreciate what someone has said to me, I can remove it from site and mind.
+       * So if i am not feeling comfortable with what I have said to someone publicly about their work or I do not appreciate what someone has said to 
+            me, I can remove it from site and mind.
