@@ -1,6 +1,6 @@
 # Database Schema
 
-![image](https://github.com/OrangeTabia/Python-Project/assets/131227932/0856d921-fc2b-474a-b1ce-41e04f2ed815)
+![image]()
 
 ## `Users`
 
@@ -8,11 +8,12 @@
 |---------------|---------------|----------------------------------|
 | id            | integer       | not null, primary key            |
 | name          | string(100)   | not null                         |
+| user_name     | string(100)   | not null, unique                 |
 | email         | string(50)    | not null, unique                 |
 | password      | string(50)    | not null                         |
 | profile_image | string        | not null                         |
-| created_at    | datetime      | not null, default(CURRENT_DATE)  |
-| updated_at    | datetime      | not null, default(CURRENT_DATE)  |
+| created_at    | date          | not null, default(CURRENT_DATE)  |
+| updated_at    | date          | not null, default(CURRENT_DATE)  |
 
 
 ## `Notebooks`
