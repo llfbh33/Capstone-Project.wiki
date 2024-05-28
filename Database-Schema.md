@@ -75,7 +75,7 @@
 
 ## BONUS
 
-![image]()
+![image](https://github.com/llfbh33/Capstone-Project/blob/main/PenCrafted-DatabaseSchemaBonus.png)
 
 
 ## `Followers` - join table
