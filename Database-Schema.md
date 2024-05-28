@@ -51,8 +51,6 @@
 | id                | integer   | not null, primary key |
 | notebook_Id       | integer   | not null, foreign key |
 | entry_Id          | integer   | not null, foreign key |
-| friends_expense_id| integer   | foreign key           |
-| group_expense_id  | integer   | foreign key           |
 | amount            | integer   | not null              |
 | payment_date      | date      | not null              |
 | created_at        | datetime  | not null              |
