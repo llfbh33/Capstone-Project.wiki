@@ -44,7 +44,13 @@ PenCrafted, an EverNote clone, is a website for users to have a safe space to ex
 * Users can follow another user.
 * Users can stop following another user.
 * Users can see all users they are following on the left nav bar.
-* Users can easily access any entries which are publicly posted by a user they are following on the left nav bar.
+* Users can easily access any entries which are publicly posted by a user they are following on the left navigation bar.
+
+## 6. Bonus Likes
+
+* Users can like another users post.
+* Users can remove their like of another users post.
+* Users can see easily see all posts they liked on the left navigation bar.
 
 ## 6. Bonus Tags
 
