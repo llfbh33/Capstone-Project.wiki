@@ -9,7 +9,6 @@
 | id            | integer       | not null, primary key            |
 | name          | string(60)    | not null                         |
 | user_name     | string(60)    | not null, unique                 |
-| email         | string(60)    | not null, unique                 |
 | password      | string(50)    | not null                         |
 | profile_image | string(255)   | not null                         |
 | theme         | string(50)    | not null, default('default')     |
