@@ -12,6 +12,7 @@
 | email         | string(50)    | not null, unique                 |
 | password      | string(50)    | not null                         |
 | profile_image | string        | not null                         |
+| theme         | string(50)    | not null, default('default')      |
 | created_at    | date          | not null, default(CURRENT_DATE)  |
 | updated_at    | date          | not null, default(CURRENT_DATE)  |
 
@@ -23,10 +24,6 @@
 | id          | integer       | not null, primary key             |
 | user_id     | integer       | not null, foreign key             |
 | name        | string(100)   | not null,                         |
-| theme       | string(50)    | not null, default('default')      |
-| banner      | string(255)   | not null, default(the link below) |
-'https://www.canva.com/design/DAGGZWfPTBE/PGDDr-Spsgq2NEZ-yvrBbQ/view?utm_content=DAGGZWfPTBE&utm_campaign=designshare&utm_medium=link&utm_source=editor'
-| is_public   | boolean       | not null, default(false)          |
 | created_at  | datetime      | not null, default(CURRENT_DATE)   |
 | updated_at  | datetime      | not null, default(CURRENT_DATE)   |
 
@@ -40,22 +37,19 @@
 | notebook_id | integer     | not null, foreign key    |
 | name        | string(100) | not null                 |
 | content     | blob        |                          |
-| is_public   | boolean     | not null, default(false) |
 | created_at  | datetime    | not null                 |
 | updated_at  | datetime    | not null                 |
 
 
 ## `Posts`
 
-| column name       | data type | details               |
-|-------------------|-----------|-----------------------|
-| id                | integer   | not null, primary key |
-| notebook_Id       | integer   | not null, foreign key |
-| entry_Id          | integer   | not null, foreign key |
-| amount            | integer   | not null              |
-| payment_date      | date      | not null              |
-| created_at        | datetime  | not null              |
-| updated_at        | datetime  | not null              |
+| column name       | data type   | details               |
+|-------------------|-------------|-----------------------|
+| id                | integer     | not null, primary key |
+| entry_Id          | integer     | not null, foreign key |
+| message           | string(250) |                       |
+| created_at        | date        | not null              |
+| updated_at        | date        | not null              |
 
 
 ## `Comments`
