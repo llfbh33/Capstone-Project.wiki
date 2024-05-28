@@ -2,9 +2,9 @@
 
 ### Sign Up
 
-* As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-  * When I'm on the `/signup` page:
-    * I would like to be able to enter my email, name, and preferred password on a clearly laid out form.
+* As an unregistered and unauthorized user, I want to be able to sign up for the PenCrafted via a sign-up form.
+  * When I'm on the `/` page and click on the sign up button:
+    * I would like to be able to enter my email, name, username and preferred password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the sign-up form.
       * So that I can seamlessly access the site's functionality
   * When I enter invalid data on the sign-up form:
@@ -14,8 +14,13 @@
 ### Log in
 
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
-  * When I'm on the `/login` page:
-    * I would like to be able to enter my email and password on a clearly laid out form.
+  * When I'm on the `/` page and click the Login button:
+    * I would like to be able to enter my email or username and password on a clearly laid out form.
+    * I would like the website to log me in upon successful completion of the login form.
+      * So that I can seamlessly access the site's functionality.
+  * When I'm on the `/` page:
+    * I would like to be able to enter my email or username on a clearly laid out form.
+    * If my email or username is valid, I would like to be able to enter my password in a clearly laid out form.
     * I would like the website to log me in upon successful completion of the login form.
       * So that I can seamlessly access the site's functionality
   * When I enter invalid data on the log-up form:
@@ -24,14 +29,14 @@
 
 ### Demo User
 
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
-  * When I'm on either the `/signup` or `/login` pages:
+* As an unregistered and unauthorized user, I would like an easy to find and clear button on the `/` page, sign up modal, and log in modal to allow me to visit the site as a guest without signing up or logging in.
+  * When I'm on either the `/` page, sign up modal or login modal:
     * I can click on a Demo User button to log me in and allow me access as a normal user.
       * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
 ### Log Out
 
-* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+* As a logged in user, I want to log out via an easy to find log out button at the bottom of the left side navigation bar.
   * While on any page of the site:
     * I can log out of my account and be redirected to the landing page.
       * So that I can easily log out to keep my information secure.
@@ -41,10 +46,12 @@
 
 ### Create Notebook
 
-* As a logged in user, I want to be able to create a Notebook.
-  * When I'm on the `/profile` page:
-    * I can add a new notebook to my list of notebooks.
+* As a logged in authorized user, I want to be able to create a Notebook.
+  * When I'm on the `/home` page:
+    * I can add a new notebook to my collection of notebooks.
       * So I can have a location to store all writing centered around a specific topic
+    * I will be directed to the `/notebook/:notebookId` page.
+      * So that I am able to start entering information into my notebook right away.
 
 ### Viewing Notebooks
 
