@@ -24,6 +24,7 @@
 | id          | integer       | not null, primary key             |
 | user_id     | integer       | not null, foreign key             |
 | name        | string(100)   | not null,                         |
+| about       | string(400)   |                                   |
 | created_at  | date          | not null, default(CURRENT_DATE)   |
 | updated_at  | date          | not null, default(CURRENT_DATE)   |
 
