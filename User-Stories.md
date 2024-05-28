@@ -4,7 +4,7 @@
 
 * As an unregistered and unauthorized user, I want to be able to sign up for the PenCrafted via a sign-up form.
   * When I'm on the `/` page and click on the sign up button:
-    * I would like to be able to enter my email, name, username and preferred password on a clearly laid out form.
+    * I would like to be able to enter my name, username and preferred password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the sign-up form.
       * So that I can seamlessly access the site's functionality
   * When I enter invalid data on the sign-up form:
@@ -15,12 +15,12 @@
 
 * As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
   * When I'm on the `/` page and click the Login button:
-    * I would like to be able to enter my email or username and password on a clearly laid out form.
+    * I would like to be able to enter my username and password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the login form.
       * So that I can seamlessly access the site's functionality.
   * When I'm on the `/` page:
-    * I would like to be able to enter my email or username on a clearly laid out form.
-    * If my email or username is valid, I would like to be able to enter my password in a clearly laid out form.
+    * I would like to be able to enter my username on a clearly laid out form.
+    * If my username is valid, I would like to be able to enter my password in a clearly laid out form.
     * I would like the website to log me in upon successful completion of the login form.
       * So that I can seamlessly access the site's functionality
   * When I enter invalid data on the log-up form:
@@ -36,7 +36,7 @@
 
 ### Log Out
 
-* As a logged in user, I want to log out via an easy to find log out button at the bottom of the left side navigation bar.
+* As a logged in authorized user, I want to log out via an easy to find log out button at the bottom of the left side navigation bar.
   * While on any page of the site:
     * I can log out of my account and be redirected to the landing page.
       * So that I can easily log out to keep my information secure.
@@ -48,68 +48,73 @@
 
 * As a logged in authorized user, I want to be able to create a Notebook.
   * When I'm on the `/home` page:
-    * I can add a new notebook to my collection of notebooks.
-      * So I can have a location to store all writing centered around a specific topic
-    * I will be directed to the `/notebook/:notebookId` page.
-      * So that I am able to start entering information into my notebook right away.
+    * I can add a new notebook to my collection of notebooks with a unique name and ability to provide a description of what types of writing the 
+           notebook will contain.
+       * So I can have a specific location to store all my writing which is centered around the topic I describe.
+  * When I create a notebook 
+     *I will be directed to the `/notebook/:notebookId` page.
+       * So that I am able to start writing entries in my notebook right away.
 
 ### Viewing Notebooks
 
-* As a logged in user, I want to be able to view all of the notebooks I have created.
-  * When I'm on the `/profile` page:
+* As a logged in authorized user, I want to be able to view all of the notebooks I have created.
+  * When I'm on the `/home` page:
     * I can view all the notebooks I have previously created.
-      * So I can see if any new entries need a new notebook or will fit within a previously created category
+      * So I can easily organize any new writing ideas I may have.
 
 ### Updating a Notebook
 
-* As a logged in user, I want to be able to edit my notebooks by clicking an Edit button associated with the notebook.
-  * When I'm on the `/profile` or `/profile/notebook/:notebookId` pages:
-    * I can edit the name and theme of a notebook
-      * So that I can fix any errors or change the name or theme as my understanding of each work evolves.
+* As a logged in authorized user, I want to be able to edit my notebooks by clicking an Edit button associated with the notebook.
+  * When I'm on the `/home` or `/home/notebook/:notebookId` pages:
+    * I can edit the name and description of a notebook.
+      * So that I can adjust the notebooks purpose as my writing evolves and my style changes.
 
 ### Deleting Notebook
 
-* As a logged in user, I want to be able to delete any notebook I have created.
-  * When I'm on the `/profile` or `/profile/notebook/:notebookId` pages:
+* As a logged in authorized user, I want to be able to delete any notebook I have created.
+  * When I'm on the `/home` or `/home/notebook/:notebookId` pages:
    * I can permanently delete any notebook which I have created.
      * I will receive a confirmation modal to make sure I am not deleting the notebook by mistake.
-       * So if I decide I no longer enjoy the subject of the specific notebook I can leave it behind and start fresh.
+       * So if I decide I no longer enjoy the subject of the specific notebook or what I have written, I can leave it behind and start fresh.
 
 
 ## Entries
 
 ### Create an Entry
 
-* As a logged in user I want to be able to add entries to a specific notebook on `/profile/notebook/:notebookId`
-  * When I'm on the `/profile/notebook/:notebookId` page:
+* As a logged in authorized user, I want to be able to add entries to a specific notebook.
+  * When I'm on the `/home/notebook/:notebookId` page:
     * I can add a new entry to the notebook I am currently viewing.
-      * So I can separate out my ideas for the specified notebook into separate files.
+      * So I can separate out my ideas within a notebook into subcategories, keeping my mind clear to boost my creativity.
 
 ### Viewing Entries
 
-* As a logged in user, I want to be able to view all the entries I have which are associated with a specific notebook.
-  * When I'm on the `/profile/notebook/:notebookId` page:
+* As a logged in authorized user, I want to be able to view all the entries I have which are associated with a specific notebook.
+  * When I'm on the `/home/notebook/:notebookId` page:
     * I can view all my entries and rearrange them in which ever order I would like.
     * I can click on the entry I would like to see and it lets me view the entire contents of my entry.
       * So that I can keep my writing and thoughts more organized to help in my writing endeavors.
 
+* As a logged in authorized user, I want to be able to view a specific entry.
+  * When I'm on the `/home/notebook/:notebookId/entry/:entryId` page:
+    * I can view the entirety of an entries contents.
+      * So that I can review and interact with what I have previously written.
+
 ### Updating Entries
 
-* As a logged in user, I want to be able to edit the contents of my entrie.
-  * When I'm on the `/profile/notebook/:notebookId` page:
-    * I can edit the order of my entries as well as the names of my entries.
-      * So that I can rearrange my thoughts and update when needed.
+* As a logged in user, I want to be able to edit the contents of any of my entry.
   * When I'm on the `/profile/notebook/:notebookId/entry/:entryId` page:
-    * I can edit the contents of my entries
-      * So that I can write what ever I would like to and work on improving my skills over time
+    * I can edit the contents of my entries.
+      * So that I can write what ever I would like to and work on improving my skills over time.
 
 ### Deleting Entries
 
 * As a logged in user, I want to be able to delete any entry I created.
   * When I'm on the `/profile/notebook/:notebookId` page:
-    * I can delete any entry I would like to by clicking on it.
+    * I can delete any entry I would like to by clicking on a delete icon.
+       * I will receive a confirmation modal to make sure I am not deleting an entry by mistake.
   * When I'm on the `/profile/notebook/:notebookId/entry/:entryId` page:
-    * I can delete the entry I currently have open and it will then divert me to the specified notebooks page.
+    * I can delete the entry I currently have open and it will then divert me to the notebooks page from which the entry used to belong.
       * I will receive a confirmation modal to make sure I am not deleting an entry by mistake.
         * So if I decide that I do not like any of my writing in that entry I can start over fresh.
 
@@ -118,18 +123,14 @@
 
 ### Create a post
 
-* As a logged in user, I want to be able to post any notebook or sections of a notebook I feel ready to share with the community for critique.
-  * When I'm on the `/profile` or `/profile/notebook/:notebookId` page:
-    * I can click on a button associate with a notebook to set it to public which will add it to the public stream.
-      * So that I can receive acclaim, criticisms, and/or critiques for my work from the community.
-* As a logged in user, I want to be able to post any entries I feel ready to share with the community for critique.
-  * When I'm on the `/profile/notebook/:notebookId` or `/profile/notebook/:notebookId/entry/entryId` page:
-    * I can click on a button associate with a notebook to set it to public which will add it to the public stream.
+* As a logged in user, I want to be able to post any entry I feel ready to share with the community for constructive criticism.
+  * When I'm on the `/home/notebook/:notebookId` or `/home/notebook/:notebookId/entry/entryId` page:
+    * I can click on a button associate with an entry to set it to public which will add it to the public stream.
       * So that I can receive acclaim, criticisms, and/or critiques for my work from the community.
 
 ### Viewing Posts
 
-* As a logged in user, I want to be able to view all posts made to the public stream
+* As a logged in user, I want to be able to view all posts made to the public feed.
   * When I'm on the `/public` page:
     * I can view cards of the most recent posts with a small sample of the entry or notebook.
     * I can click on the card to see the contents of the notebook or an entire entry.
