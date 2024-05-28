@@ -1,6 +1,6 @@
 # Database Schema
 
-![image](https://github.com/llfbh33/Capstone-Project/blob/main/PenCrafted-DatabaseShema.png)
+![image](https://github.com/llfbh33/Capstone-Project/blob/main/DB-schema/PenCrafted-DatabaseShema.png)
 
 ## `Users`
 
