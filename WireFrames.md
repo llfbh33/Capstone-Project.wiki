@@ -1,3 +1,3 @@
 # Landing Page  `/`
 
-[[WireFrames/PenCraft-LandingPage.png|alt=octocat]]
+[[WireFrames/PenCraft-LandingPage.png]]
