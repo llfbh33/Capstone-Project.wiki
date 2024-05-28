@@ -1,6 +1,6 @@
 
 landing page `/`
-![image](https://github.com/llfbh33/Capstone-Project/blob/main/PenCraft-LandingPage-edit1.png)
+![image](https://github.com/llfbh33/Capstone-Project/blob/main/wireframes/PenCraft-LandingPage-edit1.png)
 
 ![image](https://github.com/llfbh33/Capstone-Project/blob/main/PenCraft-HomePage-edit1.png)
 
