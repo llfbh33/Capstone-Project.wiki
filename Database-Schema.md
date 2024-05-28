@@ -7,11 +7,11 @@
 | column name   | data type     | details                          |
 |---------------|---------------|----------------------------------|
 | id            | integer       | not null, primary key            |
-| name          | string(100)   | not null                         |
-| user_name     | string(100)   | not null, unique                 |
-| email         | string(50)    | not null, unique                 |
+| name          | string(60)    | not null                         |
+| user_name     | string(60)    | not null, unique                 |
+| email         | string(60)    | not null, unique                 |
 | password      | string(50)    | not null                         |
-| profile_image | string        | not null                         |
+| profile_image | string(255)   | not null                         |
 | theme         | string(50)    | not null, default('default')     |
 | created_at    | date          | not null, default(CURRENT_DATE)  |
 | updated_at    | date          | not null, default(CURRENT_DATE)  |
