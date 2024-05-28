@@ -108,6 +108,7 @@
 | id            | integer       | not null, primary key           |
 | entry_id      | integer       | not null, foreign key           |
 | note          | string(255)   | not null                        |
+| tag_section   | string(500)   |                                 |
 | created_at    | date          | not null, default(CURRENT_DATE) |
 | updated_at    | date          | not null, default(CURRENT_DATE) |
 
