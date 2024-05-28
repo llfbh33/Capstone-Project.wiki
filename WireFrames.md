@@ -10,4 +10,4 @@ landing page `/`
 
 ![image](https://github.com/llfbh33/Capstone-Project/blob/main/PenCraft-PostFeed.png)
 
-![image](https://github.com/llfbh33/Capstone-Project/blob/main/PenCraft-SinglePostById.png)
+![image](https://github.com/llfbh33/Capstone-Project/blob/main/PenCraft-PostById.png)
