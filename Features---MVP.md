@@ -63,6 +63,5 @@ PenCrafted, an EverNote clone, is a website for users to have a safe space to ex
 
 * Logged in users can merge one or more of their own entries within the same notebook.
 * Search bar for posted entries, can search by entry name, user name, or date.
-* Include a spellcheck API.
 * Include a font API
 * Add pagination to the public stream.
